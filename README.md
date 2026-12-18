@@ -11,8 +11,8 @@ I build macOS apps, web tools and small utilities that make everyday work simple
 
 ## Projects
 
-| Project | What it does | Status |
+| Project | What it does | Platform |
 |---|---|---|
-| AnyDocNiceGui | Drag & drop documents and folders on macOS and convert them to Markdown | Coming soon |
+| [AnyDoc Nice Gui](https://github.com/critrip/anydoc-nice-gui) | Native app to convert Word, PowerPoint, Excel, PDF and more into Markdown, powered by anydoc | macOS |
 
 _More projects on the way — check back soon._
